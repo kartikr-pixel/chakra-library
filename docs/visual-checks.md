@@ -14,7 +14,7 @@ Every pull request that touches `library/`, `Hindi/`, `test/`, `scripts/`, `test
 
 That workflow has a read-only token and no secrets, so it is safe on PRs from forks. A second workflow, `.github/workflows/visual-comment.yml`, runs after it finishes and posts the summary as a single PR comment, which is updated in place on every push. It never runs code from the PR. It only reads the PR number and the summary text from a small artifact, and it checks that the PR is still at the commit that was tested.
 
-A full run (66 pages × 4 variants ? 3 light widths plus 1440 px dark ? twice) takes a few minutes on a GitHub runner.
+A full run (66 pages × 4 variants — 3 light widths plus 1440 px dark — twice) takes a few minutes on a GitHub runner.
 
 ## Running it locally
 
